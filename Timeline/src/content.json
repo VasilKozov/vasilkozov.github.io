@@ -1,0 +1,1959 @@
+{
+  "version": 3,
+  "person": {
+    "name": {
+      "bg": "Васил Козов",
+      "en": "Vasil Kozov"
+    },
+    "title": {
+      "bg": "Гл. ас. д-р",
+      "en": "Chief Assistant, PhD"
+    },
+    "institution": {
+      "bg": "Русенски университет „Ангел Кънчев“",
+      "en": "University of Ruse “Angel Kanchev”"
+    },
+    "email": "vkozov@uni-ruse.bg",
+    "orcid": "0000-0001-8729-8353",
+    "profile": "https://publications.uni-ruse.bg/author/vkozov"
+  },
+  "snapshot": "2026-12-02",
+  "providedPublicationCount": 14,
+  "publications": [
+    {
+      "id": "pub-34536",
+      "kind": "publication",
+      "category": "research",
+      "title": "Leveraging Artificial Intelligence in Project Management Software Systems",
+      "authors": "Atanasova D., K. Shoylekova, V. Kozov, B Ivanova",
+      "venue": "Engineering Proceedings, EEPES 2026",
+      "publisher": "MDPI",
+      "pages": "1-11",
+      "date": "2026",
+      "year": 2026,
+      "doi": "10.3390/engproc2026154106",
+      "publicationType": "article",
+      "primaryUrl": "https://doi.org/10.3390/engproc2026154106",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "online",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-34307",
+      "kind": "publication",
+      "category": "research",
+      "title": "Deploying a Small Language Model for Semantic Search with Limited Labeled Data",
+      "authors": "Kozov, V, K. Spasov, M. Dzhurov",
+      "venue": "25th International Symposium INFOTEH-JAHORINA (INFOTEH)",
+      "publisher": "IEEE",
+      "pages": "1-6",
+      "date": "2026",
+      "year": 2026,
+      "doi": "10.1109/INFOTEH68759.2026.11477626",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.1109/INFOTEH68759.2026.11477626",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "East Sarajevo, Bosnia and Herzegovina",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-33468",
+      "kind": "publication",
+      "category": "research",
+      "title": "Exploring the potential of the generative artificial intelligence in personalized learning",
+      "authors": "Atanasova D., K. Shoylekova, V. Kozov, B. Ivanova",
+      "venue": "CoMeSySo",
+      "publisher": "Springer Nature",
+      "pages": "244-250",
+      "date": "2026-05-01",
+      "year": 2026,
+      "doi": "10.1007/978-3-032-22236-7_16",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.1007/978-3-032-22236-7_16",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Cham, Switzerland",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov",
+      "dateBasis": "first-online"
+    },
+    {
+      "id": "pub-33809",
+      "kind": "publication",
+      "category": "research",
+      "title": "AI Image and Text Generation for Students in Higher Education",
+      "authors": "Kozov, V, S. Sadulov",
+      "venue": "10th International Conference on Energy Efficiency and Agricultural Engineering (EE&AE)",
+      "publisher": "IEEE",
+      "pages": "1-6",
+      "date": "2025",
+      "year": 2025,
+      "doi": "10.1109/EEAE65901.2025.11273411",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.1109/EEAE65901.2025.11273411",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Stara Zagora, Bulgaria",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-33464",
+      "kind": "publication",
+      "category": "research",
+      "title": "Generating Synthetic Audio Information on Data Flow Between Software and Business Architecture Layers",
+      "authors": "Atanasova, D, V. Kozov, K. Shoylekova, B. Ivanova, R. Rusev",
+      "venue": "International Conference on Flexible Query Answering Systems",
+      "publisher": "",
+      "pages": "77-87",
+      "date": "2025",
+      "year": 2025,
+      "doi": "10.1007/978-3-032-05607-8_9",
+      "publicationType": "article",
+      "primaryUrl": "https://doi.org/10.1007/978-3-032-05607-8_9",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-33000",
+      "kind": "publication",
+      "category": "research",
+      "title": "A Generalized Review of Recent Robotics Research (2020-2024)",
+      "authors": "Kozov, V., A. Ivanov, G. Ivanova",
+      "venue": "2025 24th International Symposium INFOTEH-JAHORINA (INFOTEH)",
+      "publisher": "IEEE",
+      "pages": "1-5",
+      "date": "2025",
+      "year": 2025,
+      "doi": "10.1109/INFOTEH64129.2025.10959238",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.1109/INFOTEH64129.2025.10959238",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "East Sarajevo, Bosnia and Herzegovina",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-32932",
+      "kind": "publication",
+      "category": "research",
+      "title": "Comparative Analysis of Different Display Technologies for Defect Detection in 3D Objects",
+      "authors": "Kozov, V, E. Minev, M. Andreeva, T. Vassilev, R. Rusev",
+      "venue": "Technologies",
+      "publisher": "",
+      "pages": "118",
+      "date": "2025-03-14",
+      "year": 2025,
+      "doi": "10.3390/technologies13030118",
+      "publicationType": "article",
+      "primaryUrl": "https://doi.org/10.3390/technologies13030118",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-32367",
+      "kind": "publication",
+      "category": "research",
+      "title": "Research Result Differences Between Manual Research and Using AI LLMs for Analyzing Popular 3D File Formats",
+      "authors": "Kozov, V., A. Ivanov, G. Ivanova",
+      "venue": "TEM Journal",
+      "publisher": "",
+      "pages": "2637-2658",
+      "date": "2024",
+      "year": 2024,
+      "doi": "10.18421/TEM134-02",
+      "publicationType": "article",
+      "primaryUrl": "https://doi.org/10.18421/TEM134-02",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-31693",
+      "kind": "publication",
+      "category": "research",
+      "title": "Analyzing the Impact of a Structured LLM Workshop in Different Education Levels",
+      "authors": "Kozov, V., B. Ivanova, K. Shoylekova, M. Andreeva",
+      "venue": "Applied Sciences Section Computing and Artificial Intelligence",
+      "publisher": "",
+      "pages": "6280",
+      "date": "2024-07-18",
+      "year": 2024,
+      "doi": "10.3390/app14146280",
+      "publicationType": "article",
+      "primaryUrl": "https://doi.org/10.3390/app14146280",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-31380",
+      "kind": "publication",
+      "category": "research",
+      "title": "Improving Software Engineering Students’ Creative Thinking and Motivation Using Practical Prototyping and Innovation Techniques",
+      "authors": "Kozov, V, E. Minev, M. Andreeva",
+      "venue": "TEM Journal",
+      "publisher": "",
+      "pages": "646-651",
+      "date": "2024-02-27",
+      "year": 2024,
+      "doi": "10.18421/TEM131-67",
+      "publicationType": "article",
+      "primaryUrl": "https://doi.org/10.18421/TEM131-67",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-31226",
+      "kind": "publication",
+      "category": "research",
+      "title": "Practical Application of AI and Large Language Models in Software Engineering Education",
+      "authors": "Kozov, V., G. Ivanova, D. Atanasova",
+      "venue": "International Journal of Advanced Computer Science and Applications(IJACSA)",
+      "publisher": "",
+      "pages": "690-696",
+      "date": "2024",
+      "year": 2024,
+      "doi": "10.14569/IJACSA.2024.0150168",
+      "publicationType": "article",
+      "primaryUrl": "https://doi.org/10.14569/IJACSA.2024.0150168",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-30034",
+      "kind": "publication",
+      "category": "research",
+      "title": "Augmenting Student Education Using the RealityScan Application for Generating 3D Content",
+      "authors": "V. V. Kozov, B.Ivanova",
+      "venue": "Proceedings of the 46th ICT and Electronics Convention - MIPRO",
+      "publisher": "IEEE",
+      "pages": "619-625",
+      "date": "2023",
+      "year": 2023,
+      "doi": "10.23919/MIPRO57284.2023.10159773",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.23919/MIPRO57284.2023.10159773",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Croatia",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-29616",
+      "kind": "publication",
+      "category": "research",
+      "title": "Future оf 3D Visualizing Technologies in Engineering Education",
+      "authors": "Kozov, V., G. Ivanova, A. Ivanov",
+      "venue": "TEM Journal",
+      "publisher": "",
+      "pages": "66-72",
+      "date": "2023",
+      "year": 2023,
+      "doi": "10.18421/TEM121-09",
+      "publicationType": "article",
+      "primaryUrl": "https://doi.org/10.18421/TEM121-09",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-29163",
+      "kind": "publication",
+      "category": "research",
+      "title": "IMPROVING THE STUDENT ASSIGNMENT GRADING SOFTWARE SYSTEM AT THE UNIVERSITY OF RUSE",
+      "authors": "Kozov, V.",
+      "venue": "61-ST ANNUAL SCIENTIFIC CONFERENCE OF UNIVERSITY OF RUSE „ANGEL KANCHEV“ AND UNION OF SCIENTISTS – RUSE",
+      "publisher": "University of Ruse Bulgaria",
+      "pages": "37-42",
+      "date": "2022",
+      "year": 2022,
+      "doi": "",
+      "publicationType": "conference",
+      "primaryUrl": "https://conf.uni-ruse.bg/bg/docs/cp22/6.1/6.1-6.pdf",
+      "linkType": "pdf",
+      "scholarUrl": "https://scholar.google.com/scholar?q=%22IMPROVING%20THE%20STUDENT%20ASSIGNMENT%20GRADING%20SOFTWARE%20SYSTEM%20AT%20THE%20UNIVERSITY%20OF%20RUSE%22",
+      "location": "Ruse, 8 Studentska str.",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-25845",
+      "kind": "publication",
+      "category": "research",
+      "title": "Analysing the Impact of the Introduction of a Virtual Learning Environment for Measuring 3D Instruments to Mechanical Engineering Students",
+      "authors": "Kozov, V., G. Ivanova, A. Ivanov",
+      "venue": "59-th ANNUAL SCIENTIFIC CONFERENCE of University of Ruse \"New Industries, Digital Economy, Society - Projections of the Future III\", vol. 59, book 3.2 Communication and Computer Technologies",
+      "publisher": "",
+      "pages": "63-70",
+      "date": "2020",
+      "year": 2020,
+      "doi": "",
+      "publicationType": "conference",
+      "primaryUrl": "https://conf.uni-ruse.bg/bg/docs/cp20/3.2/3.2-10.pdf",
+      "linkType": "pdf",
+      "scholarUrl": "https://scholar.google.com/scholar?q=%22Analysing%20the%20Impact%20of%20the%20Introduction%20of%20a%20Virtual%20Learning%20Environment%20for%20Measuring%203D%20Instruments%20to%20Mechanical%20Engineering%20Students%22",
+      "location": "Ruse",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-24116",
+      "kind": "publication",
+      "category": "research",
+      "title": "Flipped Classroom Model And Immersive Learning In The Mechanical Engineering Education",
+      "authors": "Kozov V., G. Ivanova, A. Ivanov.",
+      "venue": "Information Technology Based Higher Education and Training ITHET 2019",
+      "publisher": "",
+      "pages": "1-5",
+      "date": "2019",
+      "year": 2019,
+      "doi": "10.1109/ITHET46829.2019.8937335",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.1109/ITHET46829.2019.8937335",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Magdeburg, Germany",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-23785",
+      "kind": "publication",
+      "category": "research",
+      "title": "Gamification in Software Engineering Education",
+      "authors": "Ivanova G., V. Kozov, P. Zlatarov",
+      "venue": "MIPRO Proceedings 2019/EE - Opatija",
+      "publisher": "GRAFIK",
+      "pages": "1685-1690",
+      "date": "2019",
+      "year": 2019,
+      "doi": "10.23919/MIPRO.2019.8757200",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.23919/MIPRO.2019.8757200",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Croatia",
+      "inProvidedList": true,
+      "source": {
+        "bg": "Списък с публикации; регистър на РУ",
+        "en": "Uploaded publication list; university register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-23562",
+      "kind": "publication",
+      "category": "research",
+      "title": "Improving Computer Engineering Students' Understanding Of Contemporary 3d Object Technologies And Integration Of Software Development Approaches",
+      "authors": "Kozov V., G. Ivanova, A. Ivanov.",
+      "venue": "13th International Technology, Education and Development Conference INTED2019 Proceedings",
+      "publisher": "",
+      "pages": "5920-5925",
+      "date": "2019",
+      "year": 2019,
+      "doi": "10.21125/inted.2019.1447",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.21125/inted.2019.1447",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Valencia, SPAIN",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-22339",
+      "kind": "publication",
+      "category": "research",
+      "title": "Designing Methodology for the Integration of 3D Printing to the Mechanical Engineering Curriculum using Virtual 3D Learning Environment",
+      "authors": "Kozov V., G. Ivanova, A. Ivanov",
+      "venue": "ICERI2018 Proceedings (ISI Web Of SCIENCE)",
+      "publisher": "",
+      "pages": "2451-2458",
+      "date": "2018",
+      "year": 2018,
+      "doi": "10.21125/iceri.2018.1534",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.21125/iceri.2018.1534",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Seville, SPAIN",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-22016",
+      "kind": "publication",
+      "category": "research",
+      "title": "A CONCEPTUAL MODEL OF 3D WEB LEARNING ENVIRONMENT FOR MECHANICAL ENGINEERING EDUCATION",
+      "authors": "Kozov V., G. Ivanova, A. Ivanov.",
+      "venue": "10th International Conference on Education and New Learning Technologies EDULEARN18 Proceedings",
+      "publisher": "",
+      "pages": "6543-6549",
+      "date": "2018",
+      "year": 2018,
+      "doi": "10.21125/edulearn.2018.1560",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.21125/edulearn.2018.1560",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Palma de Mallorca",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-21701",
+      "kind": "publication",
+      "category": "research",
+      "title": "Web Based 3D Environment for Learning and Measuring Turning Tools",
+      "authors": "Kozov V., G. Ivanova, A. Ivanov",
+      "venue": "The 14th International Scientific Conference eLearning and Software for Education",
+      "publisher": "Advanced Distributed Learning Association",
+      "pages": "84-90, vol 2",
+      "date": "2018",
+      "year": 2018,
+      "doi": "10.12753/2066-026X-18-082",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.12753/2066-026X-18-082",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Bucharest, Romania",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-23925",
+      "kind": "publication",
+      "category": "research",
+      "title": "WEB BASED APPLICATION FOR IMPROVING THE QUALITY OF THE FINANCIAL SERVICE OF STUDENTS IN THE UNIVERSITY OF RUSE",
+      "authors": "Rusev R., V. Ruseva, V. Kozov, I. Chalov",
+      "venue": "57-ма НАУЧНА КОНФЕРЕНЦИЯ  на Русенски университет „Ангел Кънчев“ и Съюз на учените – Русе „Нови индустрии, дигитална икономика, общество – проекции на бъдещето - I“",
+      "publisher": "",
+      "pages": "48–54",
+      "date": "2018",
+      "year": 2018,
+      "doi": "",
+      "publicationType": "conference",
+      "primaryUrl": "https://conf.uni-ruse.bg/bg/docs/cp18/9/9-9.pdf",
+      "linkType": "pdf",
+      "scholarUrl": "https://scholar.google.com/scholar?q=%22WEB%20BASED%20APPLICATION%20FOR%20IMPROVING%20THE%20QUALITY%20OF%20THE%20FINANCIAL%20SERVICE%20OF%20STUDENTS%20IN%20THE%20UNIVERSITY%20OF%20RUSE%22",
+      "location": "Русе, Русенски университет „Ангел Кънчев“",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-20159",
+      "kind": "publication",
+      "category": "research",
+      "title": "3D Augmented Reality Software Solution for Mechanical Engineering Education",
+      "authors": "Aliev, Y., V. Kozov, G. Ivanova, A. Ivanov",
+      "venue": "18th International Conference on Computer Systems and Technologies, Ruse, Bulgaria (SCOPUS)",
+      "publisher": "ACM, Volume 1369",
+      "pages": "318-325",
+      "date": "2017",
+      "year": 2017,
+      "doi": "10.1145/3134302.3134306",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.1145/3134302.3134306",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "New York, USA",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-23926",
+      "kind": "publication",
+      "category": "research",
+      "title": "Изследване на Google Maps api и cloud технологии за разработване на web приложения",
+      "authors": "Козов В., Б. Мутев, И. Вълова",
+      "venue": "Студентска научна сесия СНС'16, Русенски университет",
+      "publisher": "",
+      "pages": "128-132",
+      "date": "2016",
+      "year": 2016,
+      "doi": "",
+      "publicationType": "conference",
+      "primaryUrl": "http://conf.uni-ruse.bg/bg/docs/sns/2016/EEA.pdf",
+      "linkType": "pdf",
+      "scholarUrl": "https://scholar.google.com/scholar?q=%22%D0%98%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D0%BD%D0%B5%20%D0%BD%D0%B0%20Google%20Maps%20api%20%D0%B8%20cloud%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%B7%D0%B0%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B2%D0%B0%D0%BD%D0%B5%20%D0%BD%D0%B0%20web%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%22",
+      "location": "Русе, Русенски университет",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    },
+    {
+      "id": "pub-18824",
+      "kind": "publication",
+      "category": "research",
+      "title": "3D Learning Tool for Measuring of Constructive and Geometrical Parameters of Turning Tools",
+      "authors": "Ivanova G., A.Ivanov, V. Kozov",
+      "venue": "ACM International Conference Proceeding Series, Volume 1164, CompSysTech '16 Proceedings of the 17th International Conference on Computer Systems and Technologies 2016",
+      "publisher": "ACM",
+      "pages": "431-436",
+      "date": "2016",
+      "year": 2016,
+      "doi": "10.1145/2983468.2983472",
+      "publicationType": "conference",
+      "primaryUrl": "https://doi.org/10.1145/2983468.2983472",
+      "linkType": "doi",
+      "scholarUrl": "",
+      "location": "Palermo, Italy",
+      "inProvidedList": false,
+      "source": {
+        "bg": "Регистър на публикациите на РУ",
+        "en": "University publication register"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/author/vkozov"
+    }
+  ],
+  "students": [
+    {
+      "id": "thesis-206252",
+      "kind": "student",
+      "category": "student",
+      "title": "Система за автоматизиране на процеса по пазаруване в голяма верига за бързо хранене, интегрирайки POS",
+      "student": "Петър Ивайлов Мишев",
+      "facultyNumber": "206252",
+      "degree": "bachelor",
+      "programme": "software-engineering",
+      "academicYear": "2023-2024",
+      "summaryYear": 2023,
+      "date": "2024-06-08",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Система за поръчки и плащания в заведение за бързо хранене с интегриран POS терминал.",
+        "en": "A fast-food ordering and payment system integrating a POS terminal."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Петър Мишев.docx"
+    },
+    {
+      "id": "thesis-206253",
+      "kind": "student",
+      "category": "student",
+      "title": "Платформа за управление на сървъри за игри",
+      "student": "Владислав Антониев Николов",
+      "facultyNumber": "206253",
+      "degree": "bachelor",
+      "programme": "software-engineering",
+      "academicYear": "2023-2024",
+      "summaryYear": 2023,
+      "date": "2024-06-08",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Управление на сървъри за игри чрез интеграция с Discord.",
+        "en": "Game server management integrated with Discord."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Владислав Николов.docx"
+    },
+    {
+      "id": "thesis-206265",
+      "kind": "student",
+      "category": "student",
+      "title": "Видео игра „АЙСТОМА“",
+      "student": "Мартин Пламенов Панев",
+      "facultyNumber": "206265",
+      "degree": "bachelor",
+      "programme": "software-engineering",
+      "academicYear": "2023-2024",
+      "summaryYear": 2023,
+      "date": "2024-06-08",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Двумерна компютърна игра със собственоръчно създадени игрови ресурси.",
+        "en": "A two-dimensional video game with original, hand-created game assets."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Мартин Панев.docx"
+    },
+    {
+      "id": "thesis-216258",
+      "kind": "student",
+      "category": "student",
+      "title": "Система за управление на банкови услуги",
+      "student": "Виктор Ивайлов Пиколов",
+      "facultyNumber": "216258",
+      "degree": "bachelor",
+      "programme": "software-engineering",
+      "academicYear": "2024-2025",
+      "summaryYear": 2024,
+      "date": "2025-06-18",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Разработка на система за управление на банкови услуги и анализ на съществуващи решения.",
+        "en": "Development of a banking services management system and analysis of existing solutions."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Виктор Пиколов.docx"
+    },
+    {
+      "id": "thesis-216265",
+      "kind": "student",
+      "category": "student",
+      "title": "Система за подпомагане на лекари в България",
+      "student": "Никола Кирилов Кирилов",
+      "facultyNumber": "216265",
+      "degree": "bachelor",
+      "programme": "software-engineering",
+      "academicYear": "2024-2025",
+      "summaryYear": 2024,
+      "date": "2025-06-18",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Разработка на софтуерна система за подпомагане на лекари в България.",
+        "en": "Development of a software system supporting doctors in Bulgaria."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Никола Кирилов.docx"
+    },
+    {
+      "id": "thesis-146560",
+      "kind": "student",
+      "category": "student",
+      "title": "Логистична система за доставка на мебели",
+      "student": "Яница Тихомирова Николова",
+      "facultyNumber": "146560",
+      "degree": "master",
+      "programme": "software-engineering",
+      "academicYear": "2024-2025",
+      "summaryYear": 2024,
+      "date": "2025-02-08",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Логистична система за доставка на мебели. Роли: бизнес анализатор, тестер и дизайнер.",
+        "en": "A furniture delivery logistics system. Roles: business analyst, tester, and designer."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Яница Николова.docx"
+    },
+    {
+      "id": "thesis-236300",
+      "kind": "student",
+      "category": "student",
+      "title": "Автоматизирана система за подготовка и издаване на официални документи за студенти „e-Diploma“",
+      "student": "Мартин Светланов Джуров",
+      "facultyNumber": "236300",
+      "degree": "master",
+      "programme": "software-engineering",
+      "academicYear": "2024-2025",
+      "summaryYear": 2024,
+      "date": "2025-01-31",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "e-Diploma: подготовка и издаване на официални студентски документи. Роли: софтуерен архитект, инженер по данни, разработчик и контрол на качеството.",
+        "en": "e-Diploma: preparing and issuing official student documents. Roles included software architecture, data engineering, development, and quality assurance."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Мартин Джуров.docx"
+    },
+    {
+      "id": "thesis-216296",
+      "kind": "student",
+      "category": "student",
+      "title": "Система за планиране и управление на дейностите в скаутска организация",
+      "student": "Калоян Иванов Кънев",
+      "facultyNumber": "216296",
+      "degree": "bachelor",
+      "programme": "software-engineering",
+      "academicYear": "2025-2026",
+      "summaryYear": 2025,
+      "date": "2026-02-12",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Система за планиране и управление на дейностите в скаутска организация в България.",
+        "en": "A system for planning and managing the activities of a scouting organisation in Bulgaria."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Калоян Кънев.docx"
+    },
+    {
+      "id": "thesis-226257",
+      "kind": "student",
+      "category": "student",
+      "title": "Уеб приложение за подпомагане решаване на задачи от тип кубчето на Рубик",
+      "student": "Мартин Милчев Николов",
+      "facultyNumber": "226257",
+      "degree": "bachelor",
+      "programme": "software-engineering",
+      "academicYear": "2025-2026",
+      "summaryYear": 2025,
+      "date": "2026-06-04",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Уеб приложение за обучение и подпомагане на решаването на кубчето на Рубик.",
+        "en": "A web application supporting learning and solving Rubik’s Cube problems."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Мартин Николов 226257.docx"
+    },
+    {
+      "id": "thesis-226217",
+      "kind": "student",
+      "category": "student",
+      "title": "Компютърна игра „Cosmic Horror“",
+      "student": "Виктор Христов Атанасов",
+      "facultyNumber": "226217",
+      "degree": "bachelor",
+      "programme": "computer-science",
+      "academicYear": "2025-2026",
+      "summaryYear": 2025,
+      "date": "2026-06-03",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Компютърна игра в космоса с механизми за промяна на гравитацията.",
+        "en": "A space-set computer game with gravity-changing mechanics."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Виктор Атанасов 226217.docx"
+    },
+    {
+      "id": "thesis-246304",
+      "kind": "student",
+      "category": "student",
+      "title": "Система за управление на студентски общежития",
+      "student": "Владислав Антониев Николов",
+      "facultyNumber": "246304",
+      "degree": "master",
+      "programme": "software-engineering",
+      "academicYear": "2025-2026",
+      "summaryYear": 2025,
+      "date": "2026-02-02",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Екипна разработка на система за управление на студентски общежития. Роли: проектен мениджър и системен администратор.",
+        "en": "Team development of a student dormitory management system. Roles: project manager and system administrator."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Владислав Николов 246304.docx"
+    },
+    {
+      "id": "thesis-226186",
+      "kind": "student",
+      "category": "student",
+      "title": "Уеб приложение за разчитане на касови бележки и обработка на информацията, получена от тях",
+      "student": "Даниел Лъчезаров Лазаров",
+      "facultyNumber": "226186",
+      "degree": "bachelor",
+      "programme": "computer-science",
+      "academicYear": "2025-2026",
+      "summaryYear": 2025,
+      "date": "2026-06-02",
+      "dateBasis": "review",
+      "status": "reviewed",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Уеб приложение за разчитане на касови бележки и използване на извлечените данни за лични финанси.",
+        "en": "A web application reading receipts and using the extracted information for personal finance tracking."
+      },
+      "source": {
+        "bg": "Отзив на научния ръководител; справка за ръководство на дипломни работи",
+        "en": "Supervisor’s review; thesis supervision summary"
+      },
+      "sourceFile": "Отзив Даниел Лазаров 226186.docx"
+    },
+    {
+      "id": "thesis-238285",
+      "kind": "student",
+      "category": "student",
+      "title": "Система за видео управление на колаборативен робот-ръка",
+      "student": "Анакин Али",
+      "facultyNumber": "238285",
+      "degree": "bachelor",
+      "programme": null,
+      "date": null,
+      "asOf": "2026-12-02",
+      "dateBasis": "current-topic-list",
+      "status": "ongoing",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Разработка на система за видео управление на колаборативен робот-ръка.",
+        "en": "A proposed video-based control system for a collaborative robot arm."
+      },
+      "source": {
+        "bg": "Предоставен списък с теми; потвърждение от научния ръководител",
+        "en": "Supplied topic list; supervisor confirmation"
+      },
+      "sourceFile": "image(10).png"
+    },
+    {
+      "id": "thesis-238268",
+      "kind": "student",
+      "category": "student",
+      "title": "Уеб-базирана система за управление на бъгове и проблемни процеси при разработка на софтуер",
+      "student": "Николай Тодоров",
+      "facultyNumber": "238268",
+      "degree": "bachelor",
+      "programme": null,
+      "date": null,
+      "asOf": "2026-12-02",
+      "dateBasis": "current-topic-list",
+      "status": "ongoing",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Уеб система за управление на дефекти и проблемни процеси при разработката на софтуер.",
+        "en": "A proposed web system for managing bugs and problem processes in software development."
+      },
+      "source": {
+        "bg": "Предоставен списък с теми; потвърждение от научния ръководител",
+        "en": "Supplied topic list; supervisor confirmation"
+      },
+      "sourceFile": "image(10).png"
+    },
+    {
+      "id": "thesis-236253",
+      "kind": "student",
+      "category": "student",
+      "title": "Уеб-базирана система за превод на текст на екран, използвайки ИИ",
+      "student": "Никола Димитров",
+      "facultyNumber": "236253",
+      "degree": "bachelor",
+      "programme": null,
+      "date": null,
+      "asOf": "2026-12-02",
+      "dateBasis": "current-topic-list",
+      "status": "ongoing",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Уеб система за превод на текст от екрана чрез изкуствен интелект.",
+        "en": "A proposed web system for translating on-screen text using AI."
+      },
+      "source": {
+        "bg": "Предоставен списък с теми; потвърждение от научния ръководител",
+        "en": "Supplied topic list; supervisor confirmation"
+      },
+      "sourceFile": "image(10).png"
+    },
+    {
+      "id": "thesis-238260",
+      "kind": "student",
+      "category": "student",
+      "title": "Уеб-базирана система за генериране и управление на университетски разписи и графици",
+      "student": "Синем Хасан",
+      "facultyNumber": "238260",
+      "degree": "bachelor",
+      "programme": null,
+      "date": null,
+      "asOf": "2026-12-02",
+      "dateBasis": "current-topic-list",
+      "status": "ongoing",
+      "role": "supervisor",
+      "summary": {
+        "bg": "Уеб система за създаване и управление на университетски разписи и графици.",
+        "en": "A proposed web system for generating and managing university timetables and schedules."
+      },
+      "source": {
+        "bg": "Предоставен списък с теми; потвърждение от научния ръководител",
+        "en": "Supplied topic list; supervisor confirmation"
+      },
+      "sourceFile": "image(10).png"
+    }
+  ],
+  "events": [
+    {
+      "id": "bachelors-start",
+      "kind": "career",
+      "category": "career",
+      "title": {
+        "bg": "Начало на обучение: компютърно инженерство",
+        "en": "Computer engineering studies"
+      },
+      "summary": {
+        "bg": "Обучение за ОКС „Бакалавър“.",
+        "en": "Undergraduate studies in computer engineering."
+      },
+      "date": "2011",
+      "period": "2011–2015",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Публична автобиография на РУ",
+        "en": "Public university CV"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/cv/vkozov"
+    },
+    {
+      "id": "doctoral-centre",
+      "kind": "career",
+      "category": "career",
+      "title": {
+        "bg": "Администратор в Центъра за докторанти",
+        "en": "Administrator, Doctoral Students Centre"
+      },
+      "summary": {
+        "bg": "Поддръжка на компютри и апаратура в Центъра за докторанти.",
+        "en": "Computer and equipment support at the Doctoral Students Centre."
+      },
+      "date": "2013",
+      "period": "2013–2015",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Публична автобиография на РУ",
+        "en": "Public university CV"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/cv/vkozov"
+    },
+    {
+      "id": "bachelors-degree",
+      "kind": "career",
+      "category": "career",
+      "title": {
+        "bg": "Бакалавър: компютърно инженерство",
+        "en": "Bachelor’s degree in computer engineering"
+      },
+      "summary": {
+        "bg": "Русенски университет „Ангел Кънчев“.",
+        "en": "University of Ruse “Angel Kanchev”."
+      },
+      "date": "2015",
+      "period": "2011–2015",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Публична автобиография на РУ",
+        "en": "Public university CV"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/cv/vkozov"
+    },
+    {
+      "id": "software-engineer",
+      "kind": "career",
+      "category": "career",
+      "title": {
+        "bg": "Експерт проектиране и програмиране",
+        "en": "Software design and programming specialist"
+      },
+      "summary": {
+        "bg": "Разработка и поддръжка на университетски системи за студенти, плащания и електронно обучение.",
+        "en": "Development and maintenance of university student, payment, and e-learning systems."
+      },
+      "date": "2015",
+      "period": "2015–2024",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Публична автобиография на РУ",
+        "en": "Public university CV"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/cv/vkozov"
+    },
+    {
+      "id": "masters-degree",
+      "kind": "career",
+      "category": "career",
+      "title": {
+        "bg": "Магистър: компютърно инженерство",
+        "en": "Master’s degree in computer engineering"
+      },
+      "summary": {
+        "bg": "Русенски университет „Ангел Кънчев“.",
+        "en": "University of Ruse “Angel Kanchev”."
+      },
+      "date": "2016",
+      "period": "2015–2016",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Публична автобиография на РУ",
+        "en": "Public university CV"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/cv/vkozov"
+    },
+    {
+      "id": "phd",
+      "kind": "career",
+      "category": "career",
+      "title": {
+        "bg": "Придобита ОНС „Доктор“",
+        "en": "PhD awarded"
+      },
+      "summary": {
+        "bg": "Докторантура в Русенски университет „Ангел Кънчев“.",
+        "en": "Doctoral studies at the University of Ruse “Angel Kanchev”."
+      },
+      "date": "2022",
+      "period": "2017–2022",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Публична автобиография на РУ; последователност, уточнена от Васил Козов",
+        "en": "Public university CV; sequence confirmed by Vasil Kozov"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/cv/vkozov",
+      "sortOrder": 10
+    },
+    {
+      "id": "assistant",
+      "kind": "career",
+      "category": "career",
+      "title": {
+        "bg": "Асистент",
+        "en": "Assistant"
+      },
+      "summary": {
+        "bg": "Софтуерно инженерство, увод в програмирането, анализ на софтуерни изисквания.",
+        "en": "Teaching software engineering, introductory programming, and software requirements analysis."
+      },
+      "date": "2022",
+      "period": "2022–2023",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Публична автобиография на РУ; последователност, уточнена от Васил Козов",
+        "en": "Public university CV; sequence confirmed by Vasil Kozov"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/cv/vkozov",
+      "sortOrder": 20
+    },
+    {
+      "id": "chief-assistant",
+      "kind": "career",
+      "category": "career",
+      "title": {
+        "bg": "Главен асистент, доктор",
+        "en": "Chief Assistant, PhD"
+      },
+      "summary": {
+        "bg": "Преподаване: софтуерно инженерство, увод в програмирането, анализ на софтуерни изисквания и изкуствен интелект.",
+        "en": "Teaching software engineering, introductory programming, software requirements analysis, and artificial intelligence."
+      },
+      "date": "2023",
+      "period": "2023–",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Публична автобиография на РУ",
+        "en": "Public university CV"
+      },
+      "sourceUrl": "https://publications.uni-ruse.bg/cv/vkozov"
+    },
+    {
+      "id": "compsystech-2026",
+      "kind": "event",
+      "category": "community",
+      "title": "CompSysTech 2026",
+      "date": "2026-06-26",
+      "summary": {
+        "bg": "Член на националния организационен комитет. Помощ при работата на научния секретар и провеждането на сесии C и D.",
+        "en": "Member of the National Organizing Committee. Support for the scientific secretary and the running of sessions C and D."
+      },
+      "role": {
+        "bg": "Член на организационния комитет; помощ при сесии C и D",
+        "en": "Organising committee member; support for sessions C and D"
+      },
+      "dateEnd": "2026-06-27",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://www.compsystech.org/docs/CompSysTech26-programme.pdf",
+      "evidenceNote": {
+        "bg": "Официалната програма посочва Vasil Kozov в организационния комитет (стр. 6) и като Scientific Secretary за сесии C и D на 27 юни (стр. 12–13). Тук е използвано описанието на практическата роля, дадено от самия участник.",
+        "en": "The official programme lists Vasil Kozov on the organising committee (p. 6) and as Scientific Secretary for sessions C and D on 27 June (pp. 12–13). This record uses his own description of the practical duties."
+      },
+      "links": [
+        {
+          "url": "https://archive.compsystech.org/_cst26/",
+          "label": {
+            "bg": "Конференция",
+            "en": "Conference"
+          }
+        },
+        {
+          "url": "https://archive.compsystech.org/_cst26/index.php?cmd=dPage&pid=oc",
+          "label": {
+            "bg": "Организационен комитет",
+            "en": "Organising committee"
+          }
+        },
+        {
+          "url": "https://www.compsystech.org/docs/CompSysTech26-programme.pdf",
+          "label": {
+            "bg": "Официална програма",
+            "en": "Official programme"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bip-2026",
+      "kind": "event",
+      "category": "teaching",
+      "title": "Enhancing Future Skills through Artificial Intelligence, 3D Technologies and Robotics",
+      "date": "2026-07-06",
+      "summary": {
+        "bg": "Преподавател и ментор в Erasmus+ Blended Intensive Programme. Практически занятия за приложение на изкуствения интелект и роботиката.",
+        "en": "Lecturer and mentor in the Erasmus+ Blended Intensive Programme. Practical teaching on the application of AI and robotics."
+      },
+      "role": {
+        "bg": "Преподавател и ментор",
+        "en": "Lecturer and mentor"
+      },
+      "dateEnd": "2026-07-10",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "projectCode": "2025-1-BG01-KA131-HED-000321310-3",
+      "source": {
+        "bg": "Официални университетски обяви и програма; предоставена публикация",
+        "en": "Official university announcements and programme; supplied post"
+      },
+      "sourceUrl": "https://www.uni-ruse.bg/en/news/news-2026",
+      "links": [
+        {
+          "url": "https://www.facebook.com/galina.ivanova.710/posts/pfbid0UG3PzLmdEEA2Jv2aD5JRscCM5eSuyQk6sXCRsbC3w4yrWGDB3KnpzgWbAD5CcATNl",
+          "label": {
+            "bg": "Публикация · Facebook",
+            "en": "Facebook post"
+          }
+        },
+        {
+          "url": "https://ung.si/en/education/across-european-cross-border-university/current-opportunities/call-enhancing-future-skills-through-artificial-intelligence-3d-technologies-and-robotics-bip/",
+          "label": {
+            "bg": "Програма и дати",
+            "en": "Programme and dates"
+          }
+        }
+      ],
+      "evidenceNote": {
+        "bg": "Присъствена част: 6–10 юли 2026 г.; виртуална част: 29 юни–3 юли 2026 г.",
+        "en": "In-person component: 6–10 July 2026; virtual component: 29 June–3 July 2026."
+      }
+    },
+    {
+      "id": "math-competition",
+      "kind": "event",
+      "category": "career",
+      "title": {
+        "bg": "Математическо състезание",
+        "en": "Mathematics competition"
+      },
+      "summary": {
+        "bg": "Квестор. В бележката е посочена възможна година 2023/2024.",
+        "en": "Invigilation. The note suggests 2023 or 2024."
+      },
+      "date": null,
+      "status": "needs-confirmation",
+      "source": {
+        "bg": "Предоставени бележки за събития",
+        "en": "Supplied event notes"
+      }
+    },
+    {
+      "id": "visitors-hall",
+      "kind": "event",
+      "category": "community",
+      "title": "ЦВП / ДОСТ",
+      "summary": {
+        "bg": "Посетители и демонстрации в зала; дейност и дата за уточняване.",
+        "en": "Visitors and demonstrations; activity details and date to be confirmed."
+      },
+      "date": null,
+      "status": "needs-confirmation",
+      "source": {
+        "bg": "Предоставени бележки за събития",
+        "en": "Supplied event notes"
+      }
+    },
+    {
+      "id": "erasmus",
+      "kind": "event",
+      "category": "teaching",
+      "title": "Erasmus+",
+      "summary": {
+        "bg": "Мобилност: приемаща институция и дати за уточняване.",
+        "en": "Mobility: host institution and dates to be confirmed."
+      },
+      "date": null,
+      "status": "needs-confirmation",
+      "source": {
+        "bg": "Предоставени бележки за събития",
+        "en": "Supplied event notes"
+      }
+    },
+    {
+      "id": "game-club",
+      "kind": "event",
+      "category": "teaching",
+      "title": "Клуб „Създаване на компютърни игри“",
+      "date": "2025-01",
+      "summary": {
+        "bg": "Създаване на студентски клуб за разработка на компютърни игри към катедра „Информатика и информационни технологии“.",
+        "en": "Founded a student game development club in the Department of Computer Science and Information Technologies."
+      },
+      "role": {
+        "bg": "Основател и преподавател",
+        "en": "Founder and lecturer"
+      },
+      "dateBasis": "approximate-month",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "dateNote": {
+        "bg": "Януари 2025 г. е приблизителна начална дата по спомен на основателя. Официалната страница документира представяне на клубни разработки на 21 май 2025 г.",
+        "en": "January 2025 is an approximate founding date recalled by the founder. The official department page documents a club project showcase on 21 May 2025."
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://www.uni-ruse.bg/Departments/IIT/events",
+      "links": [
+        {
+          "url": "https://www.facebook.com/IIT.UniRuse",
+          "label": {
+            "bg": "Катедра ИИТ · Facebook",
+            "en": "IIT department · Facebook"
+          }
+        },
+        {
+          "url": "https://www.uni-ruse.bg/Departments/IIT/events",
+          "label": {
+            "bg": "Дейности на клуба",
+            "en": "Club activities"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hackathon",
+      "kind": "event",
+      "category": "community",
+      "title": "1st ACROSS Hackathon",
+      "date": "2025-06-04",
+      "summary": {
+        "bg": "Второ място за екипа на Русенския университет. Разработване на инструмент с изкуствен интелект за класифициране на научни публикации.",
+        "en": "Second place for the University of Ruse team. Development of an AI tool for classifying research publications."
+      },
+      "role": {
+        "bg": "Участник в състезателния екип",
+        "en": "Competing team member"
+      },
+      "team": "Мартин Джуров, Кристиан Спасов, Васил Козов",
+      "result": {
+        "bg": "Второ място",
+        "en": "Second place"
+      },
+      "location": {
+        "bg": "Онлайн участие; домакин — University of Craiova, INCESA",
+        "en": "Online participation; hosted by University of Craiova, INCESA"
+      },
+      "source": {
+        "bg": "ACROSS — официални резултати; Русенски университет — „Студентска искра“, октомври 2025",
+        "en": "ACROSS official results; University of Ruse newspaper, October 2025"
+      },
+      "sourceUrl": "https://www.across-alliance.eu/first-across-hackaton-wich-university-team-came-out-on-top/",
+      "links": [
+        {
+          "url": "https://www.across-alliance.eu/first-across-hackaton-wich-university-team-came-out-on-top/",
+          "label": {
+            "bg": "Резултати · ACROSS",
+            "en": "Results · ACROSS"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/MartinDzhurov/posts/pfbid0evPZRr5Zf6F92vkvqSMecLcPKdwC4a1xykZ61QQG3BhDFXSsWJQL81DwwrR1uFGfl",
+          "label": {
+            "bg": "Публикация · Facebook",
+            "en": "Facebook post"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shumen",
+      "kind": "event",
+      "category": "teaching",
+      "title": "Национален конкурс за компютърна обучаваща игра",
+      "date": "2026-02",
+      "summary": {
+        "bg": "Консултант на екипа, спечелил първа награда с „Ключът към съкровището“. Студентска разработка на Серкан Садулов и Мустафа Мустафов, подкрепена съвместно с Мартин Джуров.",
+        "en": "Advisor to the team awarded first prize for „Ключът към съкровището“. Developed by students Серкан Садулов and Мустафа Мустафов, with support alongside Мартин Джуров."
+      },
+      "role": {
+        "bg": "Консултант на екипа",
+        "en": "Team advisor"
+      },
+      "result": {
+        "bg": "Първа награда за студентския екип",
+        "en": "First prize for the student team"
+      },
+      "team": "Серкан Садулов; Мустафа Мустафов",
+      "venue": "Шуменски университет „Епископ Константин Преславски“",
+      "source": {
+        "bg": "Лична роля — Васил Козов; резултат и екип — Радио Русе, 24.02.2026",
+        "en": "Personal role — Vasil Kozov; result and team — Radio Ruse, 24 February 2026"
+      },
+      "sourceUrl": "https://radioruse.com/article/11244",
+      "dateNote": {
+        "bg": "Посочен е месецът на награждаването. Публикациите от 16 и 24 февруари 2026 г. не установяват точния ден на събитието.",
+        "en": "The award month is recorded. Reports dated 16 and 24 February 2026 do not establish the exact event day."
+      },
+      "links": [
+        {
+          "url": "https://www.facebook.com/IIT.UniRuse/posts/pfbid02NBQFShqC6CniwbiYq961zVEWy5nuuGbagS5MGWEtU1CqthZCxykGT832wFUGuy1Wl",
+          "label": {
+            "bg": "Публикация · Facebook",
+            "en": "Facebook post"
+          }
+        },
+        {
+          "url": "https://radioruse.com/article/11244",
+          "label": {
+            "bg": "Резултат и участници · Радио Русе",
+            "en": "Result and participants · Radio Ruse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "girona",
+      "kind": "event",
+      "category": "teaching",
+      "title": "ACROSS Seasonal School for Humans and Technology: AI and Education",
+      "date": "2026-11-09",
+      "summary": {
+        "bg": "Лекция и интерактивен уъркшоп „Practical Problem Solving with LLMs and AI Tools“. Съвместна изследователска работа с Mònica Puntí Brun и Мартин Джуров.",
+        "en": "Lecture and interactive workshop “Practical Problem Solving with LLMs and AI Tools”. Joint research with Mònica Puntí Brun and Мартин Джуров."
+      },
+      "role": {
+        "bg": "Преподавател и изследовател",
+        "en": "Lecturer and researcher"
+      },
+      "dateEnd": "2026-11-13",
+      "venue": "University of Girona",
+      "location": {
+        "bg": "Жирона, Испания",
+        "en": "Girona, Spain"
+      },
+      "source": {
+        "bg": "Официална новина на Русенския университет; предоставена публикация",
+        "en": "Official University of Ruse news; supplied post"
+      },
+      "sourceUrl": "https://www.uni-ruse.bg/news/news",
+      "links": [
+        {
+          "url": "https://www.facebook.com/IIT.UniRuse/posts/pfbid023eZBt3jK5UA5GyPcGQapKAyhV2ubJijYAh8sU53Pe5KUTWunKPZ4oZrZFMychEhYl",
+          "label": {
+            "bg": "Публикация · Facebook",
+            "en": "Facebook post"
+          }
+        },
+        {
+          "url": "https://www.uni-ruse.bg/news/news",
+          "label": {
+            "bg": "Университетска новина",
+            "en": "University news"
+          }
+        }
+      ]
+    },
+    {
+      "id": "compsystech-2024",
+      "kind": "event",
+      "category": "community",
+      "title": "CompSysTech 2024",
+      "date": "2024-06-14",
+      "summary": {
+        "bg": "Член на националния организационен комитет. Присъствена организационна помощ и съдействие на научния секретар.",
+        "en": "Member of the National Organizing Committee. On-site organisational assistance and support for the scientific secretary."
+      },
+      "role": {
+        "bg": "Член на организационния комитет",
+        "en": "Organising committee member"
+      },
+      "dateEnd": "2024-06-15",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://archive.compsystech.org/_cst24/index.php?cmd=dPage&pid=oc",
+      "evidenceNote": {
+        "bg": "Членството е потвърдено в официалния списък за 2024 г.; помощта на място е по лични данни.",
+        "en": "Committee membership is confirmed in the official 2024 list; on-site duties are supplied by the participant."
+      },
+      "links": [
+        {
+          "url": "https://archive.compsystech.org/_cst24/",
+          "label": {
+            "bg": "Конференция",
+            "en": "Conference"
+          }
+        },
+        {
+          "url": "https://archive.compsystech.org/_cst24/index.php?cmd=dPage&pid=oc",
+          "label": {
+            "bg": "Организационен комитет",
+            "en": "Organising committee"
+          }
+        }
+      ]
+    },
+    {
+      "id": "compsystech-2025",
+      "kind": "event",
+      "category": "community",
+      "title": "CompSysTech 2025",
+      "date": "2025-06-27",
+      "summary": {
+        "bg": "Присъствена помощ при провеждането на конференцията и съдействие на научния секретар.",
+        "en": "On-site assistance with conference operations and support for the scientific secretary."
+      },
+      "role": {
+        "bg": "Организационна помощ на научния секретар",
+        "en": "Organisational support for the scientific secretary"
+      },
+      "dateEnd": "2025-06-28",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://archive.compsystech.org/_cst25/index.php?cmd=dPage&pid=oc",
+      "evidenceNote": {
+        "bg": "Участието е посочено от Васил Козов. Името му не фигурира в публикувания организационен комитет за 2025 г.",
+        "en": "Participation is supplied by Vasil Kozov. His name does not appear in the published 2025 organising committee."
+      },
+      "links": [
+        {
+          "url": "https://archive.compsystech.org/_cst25/",
+          "label": {
+            "bg": "Конференция",
+            "en": "Conference"
+          }
+        },
+        {
+          "url": "https://archive.compsystech.org/_cst25/index.php?cmd=dPage&pid=oc",
+          "label": {
+            "bg": "Организационен комитет",
+            "en": "Organising committee"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ruse-ai-hack-jury",
+      "kind": "event",
+      "category": "community",
+      "title": "RUSE AI HACK ’26",
+      "date": "2026-04-24",
+      "summary": {
+        "bg": "Член на журито на 48-часовия хакатон за разработване на софтуер с помощта на изкуствен интелект. Организатор: Startup Factory, с подкрепата на Русенския университет.",
+        "en": "Jury member at the 48-hour hackathon for software development with AI. Organised by Startup Factory with support from the University of Ruse."
+      },
+      "role": {
+        "bg": "Член на журито",
+        "en": "Jury member"
+      },
+      "dateEnd": "2026-04-26",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Лична роля и предоставена публикация; публичен отчет за събитието",
+        "en": "Personal role and supplied post; public event report"
+      },
+      "sourceUrl": "https://www.facebook.com/IIT.UniRuse/posts/pfbid0K8bG9opEVba7GB8v6yFvdsvdZvupQoAqv8abZ6iK3K1WGMjYwHM9p2noZmw6cU1wl",
+      "links": [
+        {
+          "url": "https://www.facebook.com/IIT.UniRuse/posts/pfbid0K8bG9opEVba7GB8v6yFvdsvdZvupQoAqv8abZ6iK3K1WGMjYwHM9p2noZmw6cU1wl",
+          "label": {
+            "bg": "Публикация · Facebook",
+            "en": "Facebook post"
+          }
+        }
+      ]
+    },
+    {
+      "id": "baba-tonka-2022",
+      "kind": "event",
+      "category": "teaching",
+      "title": "МГ „Баба Тонка“",
+      "date": "2022",
+      "summary": {
+        "bg": "Преподаване на модул по информатика — уеб програмиране, като университетски преподавател в подкрепа на училището при недостиг на учители.",
+        "en": "Taught the informatics module in web programming as a university lecturer, supporting the school during a teacher shortage."
+      },
+      "role": {
+        "bg": "Университетски преподавател",
+        "en": "University lecturer"
+      },
+      "academicYear": "2022–2023",
+      "period": "2022–2023",
+      "dateBasis": "academic-year",
+      "source": {
+        "bg": "Предоставени данни от Васил Козов",
+        "en": "Details supplied by Vasil Kozov"
+      },
+      "venue": "МГ „Баба Тонка“, Русе",
+      "dateNote": {
+        "bg": "Периодът е учебна година; точни начална и крайна дата не са посочени.",
+        "en": "The period is an academic year; exact start and end dates were not supplied."
+      }
+    },
+    {
+      "id": "baba-tonka-2023",
+      "kind": "event",
+      "category": "teaching",
+      "title": "МГ „Баба Тонка“",
+      "date": "2023",
+      "summary": {
+        "bg": "Преподаване на модул по информатика — уеб програмиране, като университетски преподавател в подкрепа на училището при недостиг на учители.",
+        "en": "Taught the informatics module in web programming as a university lecturer, supporting the school during a teacher shortage."
+      },
+      "role": {
+        "bg": "Университетски преподавател",
+        "en": "University lecturer"
+      },
+      "academicYear": "2023–2024",
+      "period": "2023–2024",
+      "dateBasis": "academic-year",
+      "source": {
+        "bg": "Предоставени данни от Васил Козов",
+        "en": "Details supplied by Vasil Kozov"
+      },
+      "venue": "МГ „Баба Тонка“, Русе",
+      "dateNote": {
+        "bg": "Периодът е учебна година; точни начална и крайна дата не са посочени.",
+        "en": "The period is an academic year; exact start and end dates were not supplied."
+      }
+    }
+  ],
+  "currentTopicCount": 4,
+  "currentStudentCountStated": 4,
+  "currentStudentCountNeedsConfirmation": false,
+  "currentDegreesConfirmed": true,
+  "projects": [
+    {
+      "id": "young-scientists-1",
+      "kind": "project",
+      "category": "project",
+      "title": "Национална програма „Млади учени и постдокторанти“",
+      "date": null,
+      "timelineAnchor": "2018",
+      "dateBasis": "programme-period",
+      "period": "2018–2021",
+      "role": {
+        "bg": "Участник в програмата",
+        "en": "Programme participant"
+      },
+      "summary": {
+        "bg": "Участие в първата национална програма „Млади учени и постдокторанти“.",
+        "en": "Participation in the first national programme „Млади учени и постдокторанти“."
+      },
+      "programmePeriod": "2018–2021",
+      "dateNote": {
+        "bg": "2018–2021 г. е периодът на програмата, а не личният период на участие. Точните години на личното участие не са посочени. Записът е поставен в началото на програмния период.",
+        "en": "2018–2021 is the programme period, not the individual participation period. Personal participation years were not supplied. The record is positioned at the start of the programme period."
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://www.uni-ruse.bg/science/Documents/5_Programa_Mladi-ucheni2.pdf",
+      "links": [
+        {
+          "url": "https://www.uni-ruse.bg/science/Documents/5_Programa_Mladi-ucheni2.pdf",
+          "label": {
+            "bg": "Официален документ за програмите",
+            "en": "Official programme document"
+          }
+        }
+      ]
+    },
+    {
+      "id": "young-scientists-2",
+      "kind": "project",
+      "category": "project",
+      "title": "Национална програма „Млади учени и постдокторанти – 2“",
+      "date": "2023",
+      "period": "2023",
+      "role": {
+        "bg": "Участник в програмата",
+        "en": "Programme participant"
+      },
+      "summary": {
+        "bg": "Участие през 2023 г. в националната програма, финансирана от Министерството на образованието и науката.",
+        "en": "Participation in 2023 in the national programme funded by Bulgaria’s Ministry of Education and Science."
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://www.temjournal.com/content/131/TEMJournalFebruary2024_646_651.pdf",
+      "evidenceNote": {
+        "bg": "Благодарност за подкрепата по програмата е включена в съавторска публикация в TEM Journal, 2024, стр. 651. Личната година на участие е предоставена от Васил Козов.",
+        "en": "Programme support is acknowledged in a co-authored TEM Journal paper, 2024, p. 651. The personal participation year is supplied by Vasil Kozov."
+      },
+      "links": [
+        {
+          "url": "https://www.temjournal.com/content/131/TEMJournalFebruary2024_646_651.pdf",
+          "label": {
+            "bg": "Публикация с благодарност · стр. 651",
+            "en": "Paper acknowledgement · p. 651"
+          }
+        },
+        {
+          "url": "https://www.uni-ruse.bg/science/Documents/5_Programa_Mladi-ucheni2.pdf",
+          "label": {
+            "bg": "Официална програма",
+            "en": "Official programme"
+          }
+        }
+      ]
+    },
+    {
+      "id": "biofuncuimplants",
+      "kind": "project",
+      "category": "project",
+      "projectCode": "КП-06-Н67-5",
+      "title": "Нови биофункционални Cu-съдържащи TiO2 покрития, получени чрез електрофизични методи, за нуждите на съвременната имплантология.",
+      "date": "2023",
+      "period": {
+        "bg": "от 2023 г.",
+        "en": "since 2023"
+      },
+      "role": {
+        "bg": "Участник — уебсайт и популяризиране",
+        "en": "Project participant — website and dissemination"
+      },
+      "summary": {
+        "bg": "Поддръжка на уебсайта и популяризиране на проектните дейности и резултати. Изследване на биофункционални покрития за имплантологията.",
+        "en": "Website maintenance and dissemination of project activities and results. Research into biofunctional coatings for implantology."
+      },
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://biofuncuimplants.uni-ruse.bg/about.html",
+      "evidenceNote": {
+        "bg": "Васил Козов е посочен в официалния екип. Договорът е от 12.12.2022 г.; личното участие от 2023 г. и конкретните задачи са по предоставени данни.",
+        "en": "Vasil Kozov is listed in the official team. The contract dates from 12 December 2022; personal participation from 2023 and specific duties are supplied by the participant."
+      },
+      "links": [
+        {
+          "url": "https://biofuncuimplants.uni-ruse.bg/",
+          "label": {
+            "bg": "Уебсайт на проекта",
+            "en": "Project website"
+          }
+        },
+        {
+          "url": "https://biofuncuimplants.uni-ruse.bg/about.html",
+          "label": {
+            "bg": "Екип на проекта",
+            "en": "Project team"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rrp-researcher",
+      "kind": "project",
+      "category": "project",
+      "projectCode": "BG-RRP-2.013-0001-C01",
+      "title": "Русенски изследователски университет",
+      "date": "2024",
+      "period": {
+        "bg": "2024 – юни 2026 г.",
+        "en": "2024 – June 2026"
+      },
+      "role": {
+        "bg": "Изследовател R2",
+        "en": "R2 researcher"
+      },
+      "summary": {
+        "bg": "Изследовател в научна група 3.1.4 „Цифрови, послойни, енергийно асистирани иновативни технологии и модели“.",
+        "en": "Researcher in scientific group 3.1.4, “Digital, layered, energy-assisted innovative technologies and models”."
+      },
+      "funding": {
+        "bg": "ЕС — NextGenerationEU чрез Националния план за възстановяване и устойчивост",
+        "en": "EU — NextGenerationEU through Bulgaria’s National Recovery and Resilience Plan"
+      },
+      "programmePeriod": "08.04.2024–30.06.2026",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://www.uni-ruse.bg/nik/3-1-4/Documents/3-1-4-VKozov_eng.pdf",
+      "dateNote": {
+        "bg": "Лично участие: 2024 – средата на 2026 г., по предоставени данни. Общ период на проекта: 08.04.2024–30.06.2026. Точната лична начална дата не е посочена.",
+        "en": "Personal participation: 2024 to mid-2026, as supplied. Overall project: 8 April 2024–30 June 2026. The exact personal start date was not supplied."
+      },
+      "links": [
+        {
+          "url": "https://www.uni-ruse.bg/nik/project",
+          "label": {
+            "bg": "Проект и период",
+            "en": "Project and dates"
+          }
+        },
+        {
+          "url": "https://www.uni-ruse.bg/nik/3-1-4/Documents/3-1-4-VKozov_eng.pdf",
+          "label": {
+            "bg": "Официален профил на изследовател",
+            "en": "Official researcher profile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "across-project",
+      "kind": "project",
+      "category": "project",
+      "title": "ACROSS — European University for Cross-Border Knowledge Sharing",
+      "projectCode": "101177485",
+      "date": "2025",
+      "period": {
+        "bg": "от 2025 г.",
+        "en": "since 2025"
+      },
+      "active": true,
+      "role": {
+        "bg": "Участник в дейностите на алианса",
+        "en": "Alliance activities participant"
+      },
+      "summary": {
+        "bg": "Участие в дейностите на европейския университетски алианс ACROSS от 2025 г.",
+        "en": "Active participation in the ACROSS European University Alliance since 2025."
+      },
+      "programmePeriod": "01.01.2025–31.12.2028",
+      "funding": "Erasmus+",
+      "venue": {
+        "bg": "Русенски университет „Ангел Кънчев“",
+        "en": "University of Ruse “Angel Kanchev”"
+      },
+      "source": {
+        "bg": "Официални източници; личната роля и период са допълнени от Васил Козов",
+        "en": "Official sources; personal role and dates supplemented by Vasil Kozov"
+      },
+      "sourceUrl": "https://pb.edu.pl/across/o-projekcie/",
+      "links": [
+        {
+          "url": "https://www.across-alliance.eu/",
+          "label": {
+            "bg": "ACROSS",
+            "en": "ACROSS"
+          }
+        },
+        {
+          "url": "https://pb.edu.pl/across/o-projekcie/",
+          "label": {
+            "bg": "Официални данни за проекта",
+            "en": "Official project details"
+          }
+        }
+      ]
+    }
+  ]
+}

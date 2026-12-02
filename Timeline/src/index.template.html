@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#185a49">
+  <meta name="description" content="Vasil Kozov: publications, thesis supervision, academic experience, and events.">
+  <title>Vasil Kozov — CV timeline</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23185a49'/%3E%3Cpath d='M8 32h48M22 32V15m20 17v17' stroke='white' stroke-width='3'/%3E%3Ccircle cx='22' cy='15' r='4' fill='%23e3aa8b'/%3E%3Ccircle cx='42' cy='49' r='4' fill='%23e3aa8b'/%3E%3C/svg%3E">
+  <!-- INLINE_STYLES -->
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="toolbar">
+    <nav class="view-tabs" aria-label="Views" id="view-tabs">
+      <button data-view="timeline" class="active" data-i18n="timeline">Timeline</button>
+      <button data-view="publications" data-i18n="publications">Publications</button>
+      <button data-view="students" data-i18n="students">Students</button>
+      <button data-view="projects" data-i18n="projects">Projects</button>
+      <button data-view="events" data-i18n="events">Events</button>
+    </nav>
+    <div class="toolbar-actions">
+      <div class="language-picker" role="group" aria-label="Language"><button data-lang="bg" lang="bg" aria-label="Български">BG</button><button data-lang="en" lang="en" aria-label="English">EN</button></div>
+      <button class="button print-button" id="print-button"><span data-icon="print"></span><span data-i18n="printCv">Print CV</span></button>
+    </div>
+  </header>
+  <main class="workspace" id="main">
+    <div class="section-heading"><div><h1 id="view-title">Timeline</h1><div class="collection-counts" id="collection-counts"></div></div><div class="design-picker" id="design-picker" role="group" aria-label="Timeline layout"><button data-design="branch"><span data-icon="branch"></span><span data-i18n="branch">Branching</span></button><button data-design="metro"><span data-icon="metro"></span><span data-i18n="metro">Metro</span></button><button data-design="chronicle"><span data-icon="list"></span><span data-i18n="chronicle">Chronicle</span></button></div></div>
+    <div class="filters">
+      <div class="category-filters" id="category-filters" role="group" aria-label="Categories"></div>
+      <div class="filter-inputs"><label class="search-field"><span data-icon="search"></span><span class="sr-only" data-i18n="search">Search</span><input type="search" id="search-input" autocomplete="off" placeholder="Search titles, names, faculty numbers…"></label><label class="select-wrap"><span class="sr-only" data-i18n="year">Year</span><select id="year-filter"></select><span data-icon="down"></span></label><label class="select-wrap" id="degree-wrap"><span class="sr-only" data-i18n="degree">Degree</span><select id="degree-filter"></select><span data-icon="down"></span></label><label class="select-wrap" id="status-wrap"><span class="sr-only" data-i18n="status">Status</span><select id="status-filter"></select><span data-icon="down"></span></label><label class="select-wrap" id="publication-type-wrap"><span class="sr-only" data-i18n="publicationType">Publication type</span><select id="publication-type-filter"></select><span data-icon="down"></span></label><button class="reset-button" id="reset-filters" data-i18n="reset">Reset</button></div>
+    </div>
+    <div class="view-controls"><p id="result-count" role="status" aria-live="polite"></p><div id="timeline-actions"><button class="text-button" id="present-button"><span data-icon="play"></span><span data-i18n="present">Present</span></button><button class="text-button" id="now-button"><span data-icon="target"></span><span data-i18n="jumpNow">Now</span></button><div class="scroll-buttons"><button class="icon-button" id="scroll-prev" data-i18n-aria="earlier"><span data-icon="left"></span></button><button class="icon-button" id="scroll-next" data-i18n-aria="later"><span data-icon="right"></span></button></div></div><label class="select-wrap" id="sort-wrap"><span class="sr-only" data-i18n="sort">Sort</span><select id="sort-filter"></select><span data-icon="down"></span></label></div>
+    <div id="view-container"></div>
+    <div class="timeline-caption" id="timeline-caption"><span data-i18n="mapHelp">Scroll or drag. Select a record for details.</span><span data-i18n="mapSpacing">Equal spacing; dates shown at available precision.</span></div>
+    <nav class="year-nav" id="year-nav" aria-label="Years"></nav>
+    <div id="supplementary"></div>
+  </main>
+  <footer class="data-footer"><span id="owner-name"></span><span id="snapshot-label"></span></footer>
+  <dialog id="record-dialog" class="record-dialog" aria-labelledby="record-title"><div class="dialog-toolbar"><span id="record-position"></span><div class="dialog-toolbar-actions"><div class="language-picker" role="group" aria-label="Language"><button data-lang="bg" lang="bg" aria-label="Български">BG</button><button data-lang="en" lang="en" aria-label="English">EN</button></div><button class="icon-button" id="copy-record" data-i18n-aria="copyLink"><span data-icon="link"></span></button><button class="icon-button" id="close-record" data-i18n-aria="close"><span data-icon="close"></span></button></div></div><div id="record-content"></div><div class="dialog-navigation"><button id="record-prev" class="text-button"><span data-icon="left"></span><span data-i18n="previous">Previous</span></button><button id="record-next" class="text-button"><span data-i18n="next">Next</span><span data-icon="right"></span></button></div></dialog>
+  <dialog id="presentation-dialog" class="presentation-dialog" aria-labelledby="slide-title"><div class="presentation-toolbar"><span id="presentation-owner"></span><div class="dialog-toolbar-actions"><div class="language-picker" role="group" aria-label="Language"><button data-lang="bg" lang="bg">BG</button><button data-lang="en" lang="en">EN</button></div><button class="button" id="close-presentation"><span data-icon="close"></span><span data-i18n="exitPresentation">Exit presentation</span></button></div></div><div id="slide-content"></div><div class="presentation-footer"><span id="slide-position"></span><div id="slide-progress"></div><div class="scroll-buttons"><button id="slide-prev" class="icon-button" data-i18n-aria="previous"><span data-icon="left"></span></button><button id="slide-next" class="icon-button" data-i18n-aria="next"><span data-icon="right"></span></button></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="print-content"></div>
+  <noscript><p class="noscript">Enable JavaScript to view the timeline. / Разрешете JavaScript, за да видите хронологията.</p></noscript>
+  <!-- INLINE_DATA -->
+  <!-- INLINE_TRANSLATIONS -->
+  <!-- INLINE_APP -->
+</body>
+</html>
